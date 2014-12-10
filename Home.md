@@ -30,15 +30,15 @@ Apart from tunnellas at the start of the game and combinations needed to look at
 A game has multiple hands. When a hand ends, players count their points. Points are scored for 'maal' (any tiplu, poplu or jhiplu in the player's final hand) and for any tunnellas laid down immediately after the deal. 
 Below is the table of maal points that is primarily loaded by the app. However, these points can be modified in the app.
 
- 	               single	double	triple	tunnella
+ 	                     single	double	triple	tunnella
 
-          ordinary card	-	-	-	5
+           ordinary card	-	-	-	5
 
-         ordinary joker	-	-	-	10
+          ordinary joker	-	-	-	10
 
-   poplu or jhiplu	2	5	10	20
+         poplu or jhiplu	2	5	10	20
 
-   tiplu	        3	7	-	-
+                  tiplu	        3	7	-	-
 
    marriage	        10	30	-	-
 
