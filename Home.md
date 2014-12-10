@@ -38,9 +38,9 @@ Below is the table of maal points that is primarily loaded by the app. However, 
 
          poplu or jhiplu	2	    5	              10	       20
 
-                  tiplu	        3	    7	               -	        -
+          tiplu	                3	    7	               -	        -
 
-               marriage	        10	    30	               -	        -
+          marriage	        10	    30	               -	        -
 
 Each card can only be counted towards one item in this table - for example, a marriage is worth 10 points instead of the 2+2+3 points for the individual cards in it.
 
