@@ -21,7 +21,7 @@ The different types of three-card combination that can be collected are as follo
 * A dirty triplet consists of two cards of the same rank and different suits plus a joker - for example  5- 2- 2 - or  any three cards two of which are jokers.
 Additional information
 * In a sequence an ace can be at either end (Q-K-A or A-2-3) but not in the middle (K-A-2 is not a sequence).
-* Two identical cards plus a joker, such as  10- 10- 5, is not a valid combination: a joker cannot be used to make a tunnela, and it's not a triplet because it has two cards of the same suit.
+* Two identical cards plus a joker, such as  10- 10- 5, is not a valid combination: a joker cannot be used to make a tunnella, and it's not a triplet because it has two cards of the same suit.
 * Any player who is dealt a tunnella (three identical cards) can expose these cards immediately, and they may then be worth points at the end of the game. A tunnella that is not exposed at the start, because the owner either acquired it later or chose not to expose it, has no point value.
 
 Apart from tunnellas at the start of the game and combinations needed to look at the tiplu, completed combinations are not laid down during a hand but kept with the player until the hand ends.
@@ -31,10 +31,15 @@ A game has multiple hands. When a hand ends, players count their points. Points 
 Below is the table of maal points that is primarily loaded by the app. However, these points can be modified in the app.
 
  	               single	double	triple	tunnella
+
    ordinary card	-	-	-	5
+
    ordinary joker	-	-	-	10
+
    poplu or jhiplu	2	5	10	20
+
    tiplu	        3	7	-	-
+
    marriage	        10	30	-	-
 
 Each card can only be counted towards one item in this table - for example, a marriage is worth 10 points instead of the 2+2+3 points for the individual cards in it.
