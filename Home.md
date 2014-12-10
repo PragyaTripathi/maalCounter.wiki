@@ -38,7 +38,7 @@ Below is the table of maal points that is primarily loaded by the app. However, 
 
          poplu or jhiplu	2	    5	              10	       20
 
-          tiplu	                3	    7	               -	        -
+          tiplu	              3	    7	               -	        -
 
           marriage	        10	    30	               -	        -
 
