@@ -32,9 +32,9 @@ Below is the table of maal points that is primarily loaded by the app. However, 
 
  	               single	double	triple	tunnella
 
-   ordinary card	-	-	-	5
+          ordinary card	-	-	-	5
 
-   ordinary joker	-	-	-	10
+         ordinary joker	-	-	-	10
 
    poplu or jhiplu	2	5	10	20
 
