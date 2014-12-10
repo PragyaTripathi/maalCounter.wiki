@@ -1,14 +1,17 @@
 # Maal Counter
 Maal Counter is an android app that calculates and keeps score for card game called Marriage. Marriage is a three-pack Rummy game that is popular in Nepal.  The game requires at least two players and at most six players. Three standard 52-card packs are used without the printed jokers. Due to the number of players in the game and the number of cards used, the calculation of points can get complicated. For example, even though, a player completed a hand, he/she may not win the game as the total points are determined by the total "maal" all the players have. This app aims to solve this issue through an algorithm that calculates total points and determines a winner. The app has necessary user interface for users to easily keep track of their scores.
-The Card Game called Marriage
+
+## The Card Game called Marriage
 The main objective behind this game is to collect sets of same suit consecutive cards or different suit identical cards. A set is typically made up of 3 cards. A set of same suit consecutive cards is called a sequence, whereas, a set of different suit but identical cards is called tunnella. A dealer, who can be any player, deals cards to each player, one at a time. After each player receives 21 cards, the dealer puts the rest of the cards face down in a stack. The game then begins. Each player in turn may take either a top card from the stack or the card discarded by the previous player (on the very first turn, the first player may take the card turned up by the dealer). The player must then discard one card face up on the discard pile. Players are only allowed to pick up the latest discard. 
+
 Any player who has 3 sets of sequence or tunnella needs to show it to everybody in the game and can now choose a card at random from the stack of cards without showing anybody else. This card is called tiplu and put at the end of the stack of cards. Tiplu determines all the jokers for the current hand and carries point value. Therefore, the first objective of any player is to get three eligible sets to determine tiplu before anybody else sees it and gain an additional advantage in the game, because players who have not seen tiplu might discard it. If players do not have three sets, then they will have to keep waiting for their turn to change a card from the stack or discard pile. Later, every other player who can show three eligible sets is then allowed to look at the tiplu on the bottom of the stack, and therefore, find out which cards are jokers. 
-The card immediately above the tiplu is called poplu and that immediately below the tiplu is called jhiplu. For example, if the tiplu is  J then:
-•	the other two  J are tiplu;
-•	the three  Q are poplu;
-•	the three  10 are jhiplu;
-•	there are 12 ordinary jokers: all the  J,  J and  J.
-Any of the cards above can be a joker. A pure sequence of three jokers (jhiplu-tiplu-poplu:  10- J- Q) is called a marriage, and is the most valuable combination in the game.
+
+The card immediately above the tiplu is called poplu and that immediately below the tiplu is called jhiplu. For example, if the tiplu is ♣J then:
+•	the other two ♣J are tiplu;
+•	the three ♣Q are poplu;
+•	the three ♣10 are jhiplu;
+•	there are 12 ordinary jokers: all the  ♠J, ♦J and ♥J.
+Any of the cards above can be a joker. A pure sequence of three jokers (jhiplu-tiplu-poplu: ♣10-♣J-♣Q) is called a marriage, and is the most valuable combination in the game.
 The different types of three-card combination that can be collected are as follows (in the examples we continue to assume that the  5 is the tiplu):
 •	A tunnella consists of three identical cards - for example  6- 6- 6.
 •	A pure sequence consists of three consecutive cards of the same suit - for example  A- 2- 3.
