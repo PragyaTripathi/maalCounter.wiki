@@ -84,7 +84,7 @@ For convenience, let these points be called game score or g.
 
 Each player pays each other player the difference between the number of points they scored for cards and the total points in the pot. Let the total number of players be n and the score of an individual player be s. Let P be the total maal points of all players in a hand. 
 
-Let x1, x2, x3 and x4 be four players playing a hand of marriage. Let x4 be the winner of this hand. Let x1's maal points be s1 and game score be g1. Let x2's maal points be s2 and game score be g2 and x3's maal points be s3 and game score be g3. x4's maal points will be s4 but won't have any game score because x4 is the winner.
+`Let x1, x2, x3 and x4 be four players playing a hand of marriage. Let x4 be the winner of this hand. Let x1's maal points be s1 and game score be g1. Let x2's maal points be s2 and game score be g2 and x3's maal points be s3 and game score be g3. x4's maal points will be s4 but won't have any game score because x4 is the winner.
 
  x1 needs to get s1 points from other 3 players but need to pay game score, g1, to x4 for not being able to win and pay all the other players as well.
 
@@ -114,7 +114,7 @@ total points for x4 (p4)= -1*(p1 + p2 + p3)
 Therefore, in order to make the process simple, we need to calculate the points for x4 last and calculate the points for other players.
 
 For any player i other than the winner, the calculation of points will be,
-total points for player i (pi) = n* si – gi – P and the winner points will be, -1 * (∑n≠i (pn))
+total points for player i (pi) = n* si – gi – P and the winner points will be, -1 * (∑n≠i (pn))`
 
 ## Class Structure
  
