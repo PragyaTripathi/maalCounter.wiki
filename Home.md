@@ -14,14 +14,14 @@ The card immediately above the tiplu is called poplu and that immediately below 
 
 Any of the cards above can be a joker. A pure sequence of three jokers (jhiplu-tiplu-poplu: ♣10-♣J-♣Q) is called a marriage, and is the most valuable combination in the game.
 The different types of three-card combination that can be collected are as follows (in the examples we continue to assume that the  5 is the tiplu):
-* A tunnella consists of three identical cards - for example  6- 6- 6.
-* A pure sequence consists of three consecutive cards of the same suit - for example  A- 2- 3.
-* A dirty sequence consists of two cards of the same suit and a joker representing a third card of that suit to form a consecutive sequence - for example  6- 6- 8, or any three cards two of which are jokers.
-* A triplet consists of three cards of the same rank, but all of different suits - for example  K- K- K is a triplet.  9- 9- 9 is not a valid combination - the suits must all be different.
-* A dirty triplet consists of two cards of the same rank and different suits plus a joker - for example  5- 2- 2 - or  any three cards two of which are jokers.
+* A tunnella consists of three identical cards - for example ♥6-♥6-♥6.
+* A pure sequence consists of three consecutive cards of the same suit - for example ♠A-♠2-♠3.
+* A dirty sequence consists of two cards of the same suit and a joker representing a third card of that suit to form a consecutive sequence - for example ♦6-♣6-♦8, or any three cards two of which are jokers.
+* A triplet consists of three cards of the same rank, but all of different suits - for example ♠K-♣K-♥K is a triplet. ♠9-♠9-♣9 is not a valid combination - the suits must all be different.
+* A dirty triplet consists of two cards of the same rank and different suits plus a joker - for example ♦5-♣2-♥2 - or  any three cards two of which are jokers.
 Additional information
 * In a sequence an ace can be at either end (Q-K-A or A-2-3) but not in the middle (K-A-2 is not a sequence).
-* Two identical cards plus a joker, such as  10- 10- 5, is not a valid combination: a joker cannot be used to make a tunnella, and it's not a triplet because it has two cards of the same suit.
+* Two identical cards plus a joker, such as ♦10-♦10-♦5, is not a valid combination: a joker cannot be used to make a tunnella, and it's not a triplet because it has two cards of the same suit.
 * Any player who is dealt a tunnella (three identical cards) can expose these cards immediately, and they may then be worth points at the end of the game. A tunnella that is not exposed at the start, because the owner either acquired it later or chose not to expose it, has no point value.
 
 Apart from tunnellas at the start of the game and combinations needed to look at the tiplu, completed combinations are not laid down during a hand but kept with the player until the hand ends.
@@ -29,19 +29,48 @@ Apart from tunnellas at the start of the game and combinations needed to look at
 ## Algorithm
 A game has multiple hands. When a hand ends, players count their points. Points are scored for 'maal' (any tiplu, poplu or jhiplu in the player's final hand) and for any tunnellas laid down immediately after the deal. 
 Below is the table of maal points that is primarily loaded by the app. However, these points can be modified in the app.
-
- 	                     single	  double	  triple	     tunnella
-
-           ordinary card	-	    -	               -	       5
-
-          ordinary joker	-	    -	               -	       10
-
-         poplu or jhiplu	2	    5	              10	       20
-
-          tiplu	              3	    7	               -	        -
-
-          marriage	        10	    30	               -	        -
-
+`<table style="width:80%" border="1">
+  <tr>
+    <td></td>
+    <td>ordinary card</td>		
+    <td>ordinary joker</td>
+    <td>poplu or jhiplu</td>
+    <td>tiplu</td>
+    <td>marriage</td>
+  </tr>
+  <tr>
+    <td>single</td>
+    <td>-</td>		
+    <td>-</td>
+    <td>2</td>
+    <td>3</td>
+    <td>10</td>
+  </tr>
+  <tr>
+    <td>double</td>
+    <td>-</td>		
+    <td>-</td>
+    <td>5</td>
+    <td>7</td>
+    <td>30</td>
+  </tr>
+<tr>
+    <td>triple</td>
+    <td>-</td>		
+    <td>-</td>
+    <td>10</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+<tr>
+    <td>tunnella</td>
+    <td>5</td>		
+    <td>10</td>
+    <td>20</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+</table>`
 Each card can only be counted towards one item in this table - for example, a marriage is worth 10 points instead of the 2+2+3 points for the individual cards in it.
 
 For convenience we call the player who ended a hand the winner, even though this player may make a net loss if the other players have many "maals." 
