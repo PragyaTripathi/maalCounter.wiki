@@ -29,7 +29,7 @@ Apart from tunnellas at the start of the game and combinations needed to look at
 ## Algorithm
 A game has multiple hands. When a hand ends, players count their points. Points are scored for 'maal' (any tiplu, poplu or jhiplu in the player's final hand) and for any tunnellas laid down immediately after the deal. 
 Below is the table of maal points that is primarily loaded by the app. However, these points can be modified in the app.
-`<table style="width:80%" border="1">
+<table style="width:80%" border="1">
   <tr>
     <td></td>
     <td>ordinary card</td>		
@@ -70,7 +70,7 @@ Below is the table of maal points that is primarily loaded by the app. However, 
     <td>-</td>
     <td>-</td>
   </tr>
-</table>`
+</table>
 Each card can only be counted towards one item in this table - for example, a marriage is worth 10 points instead of the 2+2+3 points for the individual cards in it.
 
 For convenience we call the player who ended a hand the winner, even though this player may make a net loss if the other players have many "maals." 
