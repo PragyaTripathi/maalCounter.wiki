@@ -142,10 +142,7 @@ EditMaalActivity class- This activity class lets the user edit the maal point va
 
 User documentation
 
-1.	After you download and install the app, tap on the MaalCounter button.  
-2.	The home page takes 10s to load.
- 
-3.	The main menu should come up.
+1. In the main menu of the app
  
 4.	If you want to edit maal points, then click on 
   button. The following page should come up. After you are done changing current point values, click Save. 
@@ -161,19 +158,26 @@ User documentation
  
 12.	On clicking OK, you can get back to the main menu. 
 13.	In order to exit from the program, press back button on your android device.
-Limitations of the current version
+
+##Limitations of the current version
+
 Currently, there are certain limitations to this program.
+
 1.	The program is fully functional and calculates the correct scores only if there are six players to play.
+
 2.	Only five hands can be played in a game. If users want to play more than 5 hands, users will have to start a new scoreboard again.
+
 3.	Players with the same name can play. 
+
 4.	If less than two players are added to play, the program won't show an error message to the user to prompt to add more players. 
+
 5.	In the AddPointsActivity, a user can select all three options:  
 A user should only be able to click one of these three options.
+
 6.	If another user has already clicked Completed Game, the other users should not be able to click on it again. However, this functionality has not been implemented.
+
 7.	The multiplier and currency options are not currently available. Although, there is some code in place.
-Reflections
-I wanted to work on this app initially because I have always had to rely on somebody else's calculation while playing the card game Marriage. I wanted to have a quicker and smarter way to calculate the points as the calculation can get quite complicated. I began working on this app with Dr. Schep by designing the class structure and the user interface. After the design was complete, we worked on creating the algorithm. Soon after, I worked on the back-end classes to implement the algorithm. After the algorithm was implemented, I began working on the front-end Android UI development. This part was the most difficult, because I have not had much knowledge about Android application.  The things I learned from my summer internship helped me a lot. I mostly read the Google Android documentation for developers and referred to an application I had made this summer with the help of two mobile engineering interns at Intuit. I learned so much more through this app than through any other class projects I have done. 
-This app taught me some limitations of front-end implementation, which I was not familiar with before. As Android programming is still in its intermediate level, the implementations are quite limited. For example, more rows cannot be added to a table view in running mode. If a developer anticipates user to add rows, then the rows must be existent before the user runs the app. Next, passing different objects between different pages is quite tedious and difficult. Passing bundles of objects is possible but doesn't work with all android versions. While creating the app, I had to constantly think about various android devices users can have to use the app. Although sophisticated additions were available for the latest Android OS, I didn't use them, because they wouldn't run in the older versions. Lastly, I didn't have to worry much about the performance of this app, because the implementations are less and the app is not dependent on network information. Overall, this app has honed my programming skills and has given me a strong basis to start my job as a software engineer.
+
 Testing
 Let X1, X2, X3, X4, X5 and X6 be six players. 
 X1 has 1 tiplu, 2 poplu and completed the game.
