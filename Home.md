@@ -84,52 +84,64 @@ For convenience, let these points be called game score or g.
 
 Each player pays each other player the difference between the number of points they scored for cards and the total points in the pot. Let the total number of players be n and the score of an individual player be s. Let P be the total maal points of all players in a hand. 
 
-`Let x1, x2, x3 and x4 be four players playing a hand of marriage. Let x4 be the winner of this hand. Let x1's maal points be s1 and game score be g1. Let x2's maal points be s2 and game score be g2 and x3's maal points be s3 and game score be g3. x4's maal points will be s4 but won't have any game score because x4 is the winner.
+`Let x1, x2, x3 and x4 be four players playing a hand of marriage. Let x4 be the winner of this hand. Let x1's maal points be s1 and game score be g1. Let x2's maal points be s2 and game score be g2 and x3's maal points be s3 and game score be g3. x4's maal points will be s4 but won't have any game score because x4 is the winner.`
 
- x1 needs to get s1 points from other 3 players but need to pay game score, g1, to x4 for not being able to win and pay all the other players as well.
+ `x1 needs to get s1 points from other 3 players but need to pay game score, g1, to x4 for not being able to win and pay all the other players as well.`
 
-total points for x1 (p1) = 3* s1 - g1 –( s2 + s3 + s4 )……(i)
-Similarly, total points for x2 (p2) = 3* s2 – g2 –( s1 + s3 + s4 )….(ii) and 
-total points for x3 (p3) = 3* s3 – g3 –( s2 + s3 + s1 )….(iii).
+`total points for x1 (p1) = 3* s1 - g1 –( s2 + s3 + s4 )……(i)`
+`Similarly, total points for x2 (p2) = 3* s2 – g2 –( s1 + s3 + s4 )….(ii) and `
+`total points for x3 (p3) = 3* s3 – g3 –( s2 + s3 + s1 )….(iii).`
 
-Finally total points for the winner x4 = 3* s4 + g1 + g2 + g3 –( s1 + s2 + s3 )…(iv) and the process gets quite complicated. Based on the calculations above, a general pattern for calculation for each player other than the winner would be:
-total points for x1 (p1)= n* s1 - g1 – P where P=( s1 + s2 + s3 + s4 ) and n=4
+`Finally total points for the winner x4 = 3* s4 + g1 + g2 + g3 –( s1 + s2 + s3 )…(iv) and the process gets quite complicated. Based on the calculations above, a general pattern for calculation for each player other than the winner would be:`
+`total points for x1 (p1)= n* s1 - g1 – P where P=( s1 + s2 + s3 + s4 ) and n=4`
 
-Simplifying further,
-p1 = n* s1 - g1 – P = 4* s1 - g1 – ( s1 + s2 + s3 + s4 )= 4* s1 - s1 – g1 -( s2 + s3 + s4 )
-= 3* s1 - g1 –( s2 + s3 + s4 ) which is (i).
+`Simplifying further,`
+`p1 = n* s1 - g1 – P = 4* s1 - g1 – ( s1 + s2 + s3 + s4 )= 4* s1 - s1 – g1 -( s2 + s3 + s4 )`
+`= 3* s1 - g1 –( s2 + s3 + s4 ) which is (i).`
 
-Thus we can say that, 
-total points for x2 (p2)= n* s2 – g2 – P where P=( s1 + s2 + s3 + s4 ) and n=4
-total points for x3 (p3)= n* s3 – g3 – P where P=( s1 + s2 + s3 + s4 ) and n=4
+`Thus we can say that, `
+`total points for x2 (p2)= n* s2 – g2 – P where P=( s1 + s2 + s3 + s4 ) and n=4`
+`total points for x3 (p3)= n* s3 – g3 – P where P=( s1 + s2 + s3 + s4 ) and n=4`
 
-Finally, total points for x4 will be the sum of other three players multiplied by -1 because when any of the players have negative points, the winner is supposed to get them and their points have to be positive. If any of the players have positive points, then the winner has to pay out and their points have to be negative. 
+`Finally, total points for x4 will be the sum of other three players multiplied by -1 because when any of the players have negative points, the winner is supposed to get them and their points have to be positive. If any of the players have positive points, then the winner has to pay out and their points have to be negative. `
 
-total points for x4 (p4)= -1*(p1 + p2 + p3)
-= -1*[( n* s1 - g1 – P)+( n* s2 – g2 – P)+( n* s3 – g3 – P)]
-= 3*P + g1 + g2 + g3 – n* s1 – n* s2 – n* s3 
-=3*( s1 + s2 + s3 + s4 ) + g1 + g2 + g3 – 4* (s1 + s2 + s3)
-= 3* s4 + g1 + g2 + g3 - (s1 + s2 + s3) which is (iv).
+`total points for x4 (p4)= -1*(p1 + p2 + p3)`
+`= -1*[( n* s1 - g1 – P)+( n* s2 – g2 – P)+( n* s3 – g3 – P)]`
+`= 3*P + g1 + g2 + g3 – n* s1 – n* s2 – n* s3 `
+`=3*( s1 + s2 + s3 + s4 ) + g1 + g2 + g3 – 4* (s1 + s2 + s3)`
+`= 3* s4 + g1 + g2 + g3 - (s1 + s2 + s3) which is (iv).`
 
-Therefore, in order to make the process simple, we need to calculate the points for x4 last and calculate the points for other players.
+`Therefore, in order to make the process simple, we need to calculate the points for x4 last and calculate the points for other players.`
 
-For any player i other than the winner, the calculation of points will be,
-total points for player i (pi) = n* si – gi – P and the winner points will be, -1 * (∑n≠i (pn))`
+`For any player i other than the winner, the calculation of points will be,`
+`total points for player i (pi) = n* si – gi – P and the winner points will be, -1 * (∑n≠i (pn))`
 
 ## Class Structure
  
 MainHandler class- This class makes interaction between the UI and java classes possible. It creates Player objects and adds a new hand and calculates points through Hand class based on player input passed from Activity classes. 
+
 Player class- This class creates a player object with a name. It also keeps track of a user's game score and the points scored by this player in different hands.
+
 Hand class- This class calculates all players' points including the winner's. The algorithm defined above has been implemented in this class.
+
 MainActivity class- An activity class that shows the splash screen of MaalCounter. This activity's content is activity_main_page.xml.
+
 MenuActivity class- An activity class that shows all the main buttons like Start a Scoreboard and Edit Maal Points to interact with this app. This activity's content is activity_menu.xml.
+
 AddPlayersActivity class- An activity class that gets player names input from the user. This activity's content is activity_add_players.xml.
+
 ScoreboardActivity class- An activity class that has a table like structure, which shows points of different users for different hands. This activity's content is activity_scoreboard.xml.
+
 DatabasePointsHandler class- This Handler class creates and manages table of player points, which should be created empty when a user starts a new scoreboard.
+
 DatabaseMaalHandler class- This Handler class creates and manages table of maal values which should never be empty and update itself when user edits the maal point values.
+
 AddPointsActivity class- This activity class lets user to add points for a hand in the game. This activity's content is activity_add_points.xml.
+
 EditMaalActivity class- This activity class lets the user edit the maal point values and puts the updates values in Points database. This activity's content is activity_edit_maal.xml.
+
 User documentation
+
 1.	After you download and install the app, tap on the MaalCounter button.  
 2.	The home page takes 10s to load.
  
