@@ -140,3 +140,4 @@ AddPointsActivity class- This activity class lets user to add points for a hand 
 
 EditMaalActivity class- This activity class lets the user edit the maal point values and puts the updates values in Points database. This activity's content is activity_edit_maal.xml.
 
+![](https://github.com/PragyaTripathi/maalCounter/blob/master/MaalChart.pdf)
